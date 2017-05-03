@@ -10,3 +10,6 @@
 这个报错是说你要查找的对象没有在list中，说明你设置的puid不对。
 
 一般情况下是没有修改或修改的不对 [admins](https://github.com/LCTT/LCBot/blob/master/bot.py#L34) 和[groups](https://github.com/LCTT/LCBot/blob/master/bot.py#L43)
+
+### 为什么没有成功邀请好友？
+邀请好友需要被邀请者是你的好友，所以你需要设置你的微信加好友的策略为，需要验证加好友。当然，无论他的验证信息是什么，都会被同意的。
