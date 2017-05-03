@@ -6,7 +6,7 @@
 如果是服务端调试，换用 xshell putty 等工具
 
 ### Xshell 下二维码都是特殊字符，无法扫描怎么办？
-去掉Xshell 设置中 终端中的 ** 韩中日语言中的不确定字符处理为宽字符 **
+去掉Xshell 设置中 终端中的 ** 韩中日语言中的不确定字符处理为宽字符 ** 的勾选
 
 ### 执行 `python3 bot.py` ，提示 `IndexError: list index out of range` 怎么办？
 
