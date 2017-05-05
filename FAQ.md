@@ -1,5 +1,5 @@
 ### 如何让机器人持久化运行
-参看 [如何让机器人持久化运行](https://github.com/bestony/LCBot/wiki/Daemon)
+参看 [如何让机器人持久化运行](https://github.com/LCTT/LCBot/wiki/Daemon)
 
 ### 二维码扫描不了怎么办？
 如果你是本地调试，将 https://github.com/LCTT/LCBot/blob/master/bot.py#L11 的 True 改为 False
