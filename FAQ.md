@@ -1,6 +1,9 @@
 ### 如何让机器人持久化运行
 参看 [如何让机器人持久化运行](https://github.com/LCTT/LCBot/wiki/Daemon)
 
+### 如何让机器人在后台运行？
+使用`screen`或`tmux`来使命令运行在后台。
+
 ### 二维码扫描不了怎么办？
 如果你是本地调试，将 https://github.com/LCTT/LCBot/blob/master/bot.py#L11 的 True 改为 False
 如果是服务端调试，换用 xshell putty 等工具
